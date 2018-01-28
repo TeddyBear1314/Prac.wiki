@@ -20,3 +20,8 @@ ass_array=([apple]='100dollars' [pear]='200dollars')
 
 获取数组的所有索引:
 echo ${!ass_array[*]}
+
+shell数组的第一种写法：
+arr=(1 5 10 50 100)
+
+for num in ${arr[@]}; do
