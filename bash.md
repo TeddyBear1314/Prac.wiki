@@ -16,6 +16,7 @@ ln-s apache-maven-3.1 apache-maven
 
 可以将工作目录设置成环境变量，这样切换方便一点：
 mkdir huangzhi
+
 cd huangzhi
 export DEMO_HOME=$(pwd)
 
@@ -66,3 +67,7 @@ LOG FILE HEADER
 This is a test file log
 Function: System statistics
 EOF
+
+alias的作用是暂时的，关闭终端就失效了，所以可以将alias写入~/.bashrc防止丢失
+
+\command是强制执行原来的命令，并忽略别名
